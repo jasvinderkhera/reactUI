@@ -1,0 +1,57 @@
+.banner{
+    background: url('../../assets//images/banner.webp');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    position: relative;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.hero-banner{
+    height: 600px;
+}
+
+p.upper{
+    text-transform: capitalize;
+    font-style: italic;
+    font-size: 18px;
+}
+
+.text-texture{
+    background: url('../../assets/images/texure.webp');
+    background-clip: text;
+}
+.text-texture h1{
+    color: transparent;
+    text-transform: capitalize;
+    font-size: 5rem;
+    font-weight: 600;
+}
+.lower-h1{
+    font-size: 4rem !important;
+    text-align: center;
+    font-weight: 400 !important;
+    text-transform: capitalize !important;
+}
+.ultimate-solution{
+    min-height: 600px;
+}
+
+.inner-section{
+    width: 750px;
+    text-align: center;
+}
+.ultimate-solution .text-texture h1{
+    font-size: 90px;
+}
+
+.demos{
+    font-style: italic;
+}

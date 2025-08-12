@@ -1,0 +1,26 @@
+.parallax-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.parallax-image {
+  background-image: url("https://s3.ap-south-1.amazonaws.com/awsimages.imagesbazaar.com/1200x1800-old/21259/SM1108994.jpg?date=Tue%20Aug%2012%202025%2021:29:22%20GMT+0530%20(India%20Standard%20Time)");
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+}
+
+.parallax-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}

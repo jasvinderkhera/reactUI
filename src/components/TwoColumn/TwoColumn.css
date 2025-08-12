@@ -1,0 +1,22 @@
+.two-column {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.two-column.reverse {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1;
+}
+
+.media {
+  flex: 1;
+}
+
+.media img {
+  max-width: 100%;
+  height: auto;
+}

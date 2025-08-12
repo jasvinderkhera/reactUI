@@ -1,0 +1,53 @@
+@media (max-width: 768px) {
+
+  /* navigations */
+
+  .navigation-box{
+    position: absolute;
+    right: 0;
+    width: 100%;
+    background-color: #000;
+    flex-direction: column;
+    /* display: none !important; */
+  }
+
+  .navigations{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: black;
+    height: 100vh;
+    padding-top: 100px;
+    /* display: none !important; */
+  }
+
+.banner{
+  margin-top: 80px;
+  width: 100%;
+  background-position: bottom center !important;
+  height: 450px !important;
+}
+.hero-banner{
+  height: 450px !important;
+}
+.text-texture h1{
+  font-size: 35px !important;
+}
+
+.inner-section{
+  width: 100% !important;
+}
+
+.ultimate-solution{
+  min-height: 400px !important;
+}
+
+}
+
+@media (min-width: 768px) {
+  .navigations {
+    display: block !important; /* always show on desktop */
+  }
+}
